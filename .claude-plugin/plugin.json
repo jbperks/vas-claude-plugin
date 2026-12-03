@@ -1,0 +1,16 @@
+{
+  "name": "vibe-app-scanner-fix-guide",
+  "displayName": "Vibe App Scanner Fix Guide",
+  "version": "0.1.0",
+  "description": "Review your latest completed Vibe App Scanner website report and draft a fix for its top finding.",
+  "author": {
+    "name": "Silex Dev",
+    "url": "https://vibeappscanner.com"
+  },
+  "license": "LicenseRef-Silex-Dev",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/jbperks/vas-claude-plugin#readme",
+  "supportUrl": "https://vibeappscanner.com/contact",
+  "privacyPolicyUrl": "https://vibeappscanner.com/privacy",
+  "termsOfServiceUrl": "https://vibeappscanner.com/terms"
+}
